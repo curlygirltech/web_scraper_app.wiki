@@ -1,4 +1,5 @@
-##Thunder Client
+## Thunder Client
+
 You don't have to install this, unless you also want to use it to test API and debug. (You could use Postman, since you already have that install) I am installing it on the backend to test and debug since I can do all the testing and debugging through one extension.
 
 To install, [go here](https://www.thunderclient.com) or in VsCode, click on extensions and type "Thunder Client" and install.
